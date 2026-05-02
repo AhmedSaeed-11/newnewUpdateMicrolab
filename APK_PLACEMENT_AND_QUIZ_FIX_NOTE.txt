@@ -1,0 +1,10 @@
+Arduino APK placement:
+- Put the Android APK file here exactly:
+  public/ar/courses/GJEssCneqqQIF9D6svyk/app.apk
+
+What was fixed:
+- Arduino AR card now auto-uses the course folder path above even if no APK link is saved in Firestore.
+- QR opens the installed Android app through the deep link first, and falls back to the APK download page if the app is not installed.
+- Download APK button downloads the APK file directly.
+- Copy APK Link copies the direct APK file link.
+- Quiz attempts for PIC, AT89C51, and ESP32 now unlock again after the learner returns to the content and reaches the end of the course content again.

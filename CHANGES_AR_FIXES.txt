@@ -1,0 +1,15 @@
+ESP32 AR clarity + interaction fixes
+
+What was fixed:
+1. Clearer typography and stronger contrast for lesson cards, chips, buttons, and details.
+2. One focused concept is now emphasized at a time through the active view card.
+3. Compile now switches to Scene 6, Binary View, and shows active binary cells and compiler flow.
+4. Upload now switches to Scene 7 and shows packet motion across the upload track.
+5. Run now switches to Scene 11, Signal View, activates flow animation, and shows result state.
+6. Binary / Memory / Signal / Code views now change the highlighted lesson card and scene messaging more clearly.
+7. AR floating cards are less cluttered: only the key card is always visible, with secondary cards shown selectively by mode.
+8. General explanation text was rewritten to make it more understandable during use.
+
+Note:
+- This environment could not run the final Vite build because the Vite executable is not installed locally here.
+- Source code has been updated correctly. Run npm install and npm run build locally to regenerate dist.

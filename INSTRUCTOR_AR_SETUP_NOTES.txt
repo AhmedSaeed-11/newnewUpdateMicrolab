@@ -1,0 +1,38 @@
+INSTRUCTOR + AR SETUP NOTES
+==========================
+
+1) Instructor access
+- Open: src/lib/adminConfig.js
+- Add instructor emails inside INSTRUCTOR_EMAILS.
+- Admin emails stay inside ADMIN_EMAILS.
+- Instructors can open /instructor only.
+- Admin can open both /admin and /instructor.
+
+2) AR setup for each course
+- The course AR tab now works for every course.
+- The AR system uses this order:
+  a) course.arCourseKey if it exists
+  b) otherwise the Firestore course document id
+
+3) Folder for each course
+Put files in:
+public/ar/courses/<key>/
+
+Required files:
+- targets.mind
+- model.glb
+
+Optional file:
+- overlay.png
+
+Examples:
+public/ar/courses/YyROvITeXKDHiI3dmmpN/targets.mind
+public/ar/courses/YyROvITeXKDHiI3dmmpN/model.glb
+
+public/ar/courses/GJEssCneqqQIF9D6svyk/targets.mind
+public/ar/courses/GJEssCneqqQIF9D6svyk/model.glb
+
+4) Important
+- The folder name must match the key exactly.
+- If you want automatic linking, leave arCourseKey empty and use the Firestore document id as the folder name.
+- After adding files, restart the dev server and hard refresh the browser.

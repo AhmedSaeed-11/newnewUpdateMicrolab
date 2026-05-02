@@ -1,0 +1,42 @@
+Arduino AR QR + APK setup
+=========================
+
+What is ready in this project
+-----------------------------
+- The Arduino QR code no longer points directly to the APK file.
+- It now opens a smart launcher page at /ar/open-app.html.
+- That page tries to open the installed Android app using the app deep link.
+- If the app is not installed, the learner sees a clear message telling them to download the APK first.
+- The Download APK button still downloads the APK file directly.
+- The Copy APK Link button still copies the direct APK file URL.
+
+Where to place the APK file
+---------------------------
+Preferred local path:
+public/ar/courses/arduino/app.apk
+
+Then set the Arduino course APK link to:
+/ar/courses/arduino/app.apk
+
+Deep link value to use
+----------------------
+Default deep link prepared in the website:
+boardlabar://arduino-ar
+
+Your Unity Android app must be configured to receive the same deep link.
+If your app uses a different deep link, update the Arduino course field:
+App deep link
+
+Admin fields added for the Arduino course
+-----------------------------------------
+- Arduino AR APK link
+- APK label
+- App deep link
+
+Expected user flow
+------------------
+1. User installs the APK on an Android phone.
+2. User scans the QR code on the Arduino course page.
+3. The launcher page tries to open the installed app directly.
+4. If the app exists, Android opens the app and the app should load the Arduino AR experience.
+5. If the app is not installed, the learner sees the download message and can install the APK.
